@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TesterRJ45</class>
+ <widget class="QWidget" name="TesterRJ45">
+  <property name="windowTitle">
+   <string>Tester RJ45 🔌</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+
+   <!-- TYTUŁ -->
+   <item>
+    <widget class="QLabel" name="titleLabel">
+     <property name="text">
+      <string>🔌 Tester RJ45</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="styleSheet">
+      <string>color: #00d1ff; font-size: 40px; font-weight: bold;</string>
+     </property>
+    </widget>
+   </item>
+
+   <!-- INPUT IP -->
+   <item>
+    <widget class="QLineEdit" name="ipInput">
+     <property name="placeholderText">
+      <string>np. 192.168.0.1</string>
+     </property>
+     <property name="text">
+      <string>192.168.10.1</string>
+     </property>
+    </widget>
+   </item>
+
+   <!-- STATUS -->
+   <item>
+    <widget class="QLabel" name="statusLabel">
+     <property name="text">
+      <string></string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+   <!-- KONSOLA -->
+   <item>
+    <widget class="QTextEdit" name="consoleOutput">
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+
+   <!-- PRZYCISKI -->
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <item>
+      <widget class="QPushButton" name="startButton">
+       <property name="text">
+        <string>START</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="stopButton">
+       <property name="text">
+        <string>STOP</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+
+   <!-- CONFETTI -->
+   <item>
+    <widget class="QLabel" name="confettiLabel">
+     <property name="text">
+      <string></string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+
+  </layout>
+
+  <!-- STYLE -->
+  <property name="styleSheet">
+   <string>
+    QWidget {
+        background-color: #121212;
+        color: white;
+    }
+    QLineEdit {
+        background-color: #1e1e1e;
+        border: 2px solid #444;
+        padding: 10px;
+        border-radius: 8px;
+    }
+    QTextEdit {
+        background-color: black;
+        color: #00ff88;
+        border: 2px solid #333;
+    }
+   </string>
+  </property>
+
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

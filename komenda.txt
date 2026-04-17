@@ -1,0 +1,6 @@
+pyinstaller --onefile --windowed ^
+  --add-data "working;working" ^
+  --add-data "not_working;not_working" ^
+  --add-data "confetti.mp4;." ^
+  --add-data "sounds;sounds" ^
+  pinger.py
